@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Organization Management</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="dashboard">
+
+    <header class="top-header">
+      <h1>Organization Management</h1>
+      <div class="toolbar">
+        <button type="button" class="tool-btn">
+          <span class="tool-icon">👥</span>
+          <span>Collaborate</span>
+        </button>
+        <button type="button" class="tool-btn">
+          <span class="tool-icon">↗</span>
+          <span>Share</span>
+        </button>
+        <button type="button" class="tool-btn">
+          <span class="tool-icon">👤+</span>
+          <span>Assign</span>
+        </button>
+        <button type="button" class="tool-btn">
+          <span class="tool-icon">🖥</span>
+          <span>Display</span>
+        </button>
+      </div>
+    </header>
+    <div class="sub-bar">
+      <nav class="tabs" aria-label="Organization sections">
+        <a href="#users" class="tab active">Users</a>
+        <a href="#departments" class="tab">Departments</a>
+        <a href="#instructors" class="tab">Instructors</a>
+      </nav>
+      <div class="actions">
+        <button type="button" class="btn btn-outline">ADD USER</button>
+        <button type="button" class="btn btn-solid">BULK ADD</button>
+      </div>
+    </div>
+
+    
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>First/Last names</th>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Arshil Malek</td>
+            <td>abc@gmail.com</td>
+            <td>Admin</td>
+            <td><span class="status status-active" title="Active">✓</span></td>
+            <td><a href="#view-1" class="view-link">VIEW</a></td>
+          </tr>
+          <tr>
+            <td>Kunal</td>
+            <td>abc@gmail.com</td>
+            <td>Manager</td>
+            <td><span class="status status-pending" title="Pending">✓</span></td>
+            <td><a href="#view-2" class="view-link">VIEW</a></td>
+          </tr>
+          <tr>
+            <td>satu</td>
+            <td>abc@gmail.com</td>
+            <td>Sub admin</td>
+            <td><span class="status status-active" title="Active">−</span></td>
+            <td><a href="#view-3" class="view-link">VIEW</a></td>
+          </tr>
+          <tr>
+            <td>manthan</td>
+            <td>abc@gmail.com</td>
+            <td>Instructor</td>
+            <td><span class="status status-active" title="Active">✓</span></td>
+            <td><a href="#view-4" class="view-link">VIEW</a></td>
+          </tr>
+          <tr>
+            <td>Rohan</td>
+            <td>abc@gmail.com</td>
+            <td>Learner</td>
+            <td><span class="status status-active" title="Active">−</span></td>
+            <td><a href="#view-5" class="view-link">VIEW</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
